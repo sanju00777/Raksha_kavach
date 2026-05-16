@@ -1,0 +1,97 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Debug APK",
+      "type": "shell",
+      "command": ".\\gradlew.bat assembleDebug",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Builds a debug APK → app/build/outputs/apk/debug/"
+    },
+    {
+      "label": "Build Release APK",
+      "type": "shell",
+      "command": ".\\gradlew.bat assembleRelease",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Builds a release APK → app/build/outputs/apk/release/"
+    },
+    {
+      "label": "Install Debug APK on Device",
+      "type": "shell",
+      "command": ".\\gradlew.bat installDebug",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Builds and installs debug APK on connected Android device (USB Debugging must be ON)"
+    },
+    {
+      "label": "Clean Project",
+      "type": "shell",
+      "command": ".\\gradlew.bat clean",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Cleans all build outputs"
+    },
+    {
+      "label": "Run Unit Tests",
+      "type": "shell",
+      "command": ".\\gradlew.bat test",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Runs all unit tests"
+    },
+    {
+      "label": "List Connected Devices (ADB)",
+      "type": "shell",
+      "command": "C:\\Users\\My PC\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe devices",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [],
+      "detail": "Lists all connected Android devices/emulators via ADB"
+    },
+    {
+      "label": "Sync Gradle (Dependencies)",
+      "type": "shell",
+      "command": ".\\gradlew.bat --refresh-dependencies build --dry-run",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Refreshes and downloads all Gradle dependencies"
+    }
+  ]
+}
